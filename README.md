@@ -12,7 +12,7 @@ brew install --cask dstudiolabs/tap/<app>
 | [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) | Screenshot of a screen area with arrows, frames and text | `brew install --cask dstudiolabs/tap/ds-printscreen` |
 | [DS NotSleep](https://github.com/dstudiolabs/ds-notsleep) | Keep the Mac awake with the lid closed | _coming soon_ |
 | [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) | Hold a key, speak, release: text appears at the cursor | _coming soon_ |
-| [DS Telegram CallRecorder](https://github.com/dstudiolabs/ds-callrecorder) | Unofficial Telegram call recorder with on-device transcription | _coming soon_ |
+| [DS Telegram CallRecorder](https://github.com/dstudiolabs/ds-callrecorder) | Unofficial Telegram call recorder with on-device transcription | `brew install --cask dstudiolabs/tap/ds-callrecorder` |
 | [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) | Internet speed and data usage in the menu bar | _coming soon_ |
 | [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) | Claude and ChatGPT (Codex) subscription limits in the menu bar | _coming soon_ |
 
