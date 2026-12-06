@@ -1,0 +1,27 @@
+# DStudio Homebrew tap
+
+Free, open-source macOS apps made in [DStudio](https://dstudio.com.ua/soft).
+
+```sh
+brew tap dstudiolabs/tap
+brew install --cask dstudiolabs/tap/<app>
+```
+
+| App | What it does | Install |
+|---|---|---|
+| [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) | Screenshot of a screen area with arrows, frames and text | _coming soon_ |
+| [DS NotSleep](https://github.com/dstudiolabs/ds-notsleep) | Keep the Mac awake with the lid closed | _coming soon_ |
+| [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) | Hold a key, speak, release: text appears at the cursor | _coming soon_ |
+| [DS Telegram CallRecorder](https://github.com/dstudiolabs/ds-callrecorder) | Unofficial Telegram call recorder with on-device transcription | _coming soon_ |
+| [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) | Internet speed and data usage in the menu bar | _coming soon_ |
+| [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) | Claude and ChatGPT (Codex) subscription limits in the menu bar | _coming soon_ |
+
+Update: `brew upgrade --cask <app>` (the apps also check for updates themselves). Remove: `brew uninstall --cask <app>`,
+with settings: `brew uninstall --zap --cask <app>`.
+
+All apps are signed with a Developer ID, notarized by Apple and licensed under MIT.
+
+## Українською
+
+Безкоштовні програми DStudio для Mac з відкритим кодом. Встановлення: `brew install --cask dstudiolabs/tap/<програма>`.
+Усі програми — на <https://dstudio.com.ua/soft>.
