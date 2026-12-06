@@ -1,6 +1,6 @@
 cask "ds-talkprint" do
-  version "1.0.1"
-  sha256 "fc9003d00fc304ccb97f9b6c9db5cdf68775f5f93e62ad739535aebf4ccb90b9"
+  version "1.0.2"
+  sha256 "d168cdd5f0d74efea4f943c705bfc4ae98268f3dab44f6808b9fab8d8a5cfa6f"
 
   url "https://github.com/dstudiolabs/ds-talkprint/releases/download/v#{version}/DS-TalkPrint.dmg",
       verified: "github.com/dstudiolabs/ds-talkprint/"
