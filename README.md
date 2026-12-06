@@ -12,10 +12,10 @@ brew install --cask <app>
 |---|---|---|
 | [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) | Screenshot of a screen area with arrows, frames and text | `brew install --cask ds-printscreen` |
 | [DS NotSleep](https://github.com/dstudiolabs/ds-notsleep) | Keep the Mac awake with the lid closed | `brew install --cask ds-notsleep` |
-| [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) | Hold a key, speak, release: text appears at the cursor | _coming soon_ |
+| [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) | Hold a key, speak, release: text appears at the cursor | `brew install --cask ds-talkprint` |
 | [DS Telegram CallRecorder](https://github.com/dstudiolabs/ds-callrecorder) | Unofficial Telegram call recorder with on-device transcription | `brew install --cask ds-callrecorder` |
 | [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) | Internet speed and data usage in the menu bar | `brew install --cask ds-bytecontrol` |
-| [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) | Claude and ChatGPT (Codex) subscription limits in the menu bar | _coming soon_ |
+| [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) | Claude and ChatGPT (Codex) subscription limits in the menu bar | `brew install --cask ds-ailimitcontrol` |
 
 Update: `brew upgrade --cask <app>` (the apps also check for updates themselves). Remove: `brew uninstall --cask <app>`,
 with settings: `brew uninstall --zap --cask <app>`.
