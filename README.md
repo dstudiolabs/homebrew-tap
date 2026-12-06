@@ -16,8 +16,8 @@ brew install --cask <app>
 | [DS Telegram CallRecorder](https://github.com/dstudiolabs/ds-callrecorder) | Unofficial Telegram call recorder with on-device transcription | `brew install --cask ds-callrecorder` |
 | [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) | Internet speed and data usage in the menu bar | `brew install --cask ds-bytecontrol` |
 | [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) | Claude and ChatGPT (Codex) subscription limits in the menu bar | `brew install --cask ds-ailimitcontrol` |
-| [DS SortMail](https://github.com/dstudiolabs/ds-sortmail) | Sorts your inbox with AI: important, maybe, junk — read or trash in one click | _coming soon_ |
-| [DS WinPortSoft](https://github.com/dstudiolabs/ds-winportsoft) | Run Windows games on your Mac with Wine | _coming soon_ |
+| [DS SortMail](https://github.com/dstudiolabs/ds-sortmail) | Sorts your inbox with AI: important, maybe, junk — read or trash in one click | `brew install --cask ds-sortmail` |
+| [DS WinPortSoft](https://github.com/dstudiolabs/ds-winportsoft) | Run Windows games on your Mac with Wine | `brew install --cask ds-winportsoft` |
 
 Update: `brew upgrade --cask <app>` (the apps also check for updates themselves). Remove: `brew uninstall --cask <app>`,
 with settings: `brew uninstall --zap --cask <app>`.
