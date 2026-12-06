@@ -4,15 +4,16 @@ Free, open-source macOS apps made in [DStudio](https://dstudio.com.ua/soft).
 
 ```sh
 brew tap dstudiolabs/tap
-brew install --cask dstudiolabs/tap/<app>
+brew trust dstudiolabs/tap   # Homebrew 5: trust a third-party tap once
+brew install --cask <app>
 ```
 
 | App | What it does | Install |
 |---|---|---|
-| [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) | Screenshot of a screen area with arrows, frames and text | `brew install --cask dstudiolabs/tap/ds-printscreen` |
+| [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) | Screenshot of a screen area with arrows, frames and text | `brew install --cask ds-printscreen` |
 | [DS NotSleep](https://github.com/dstudiolabs/ds-notsleep) | Keep the Mac awake with the lid closed | _coming soon_ |
 | [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) | Hold a key, speak, release: text appears at the cursor | _coming soon_ |
-| [DS Telegram CallRecorder](https://github.com/dstudiolabs/ds-callrecorder) | Unofficial Telegram call recorder with on-device transcription | `brew install --cask dstudiolabs/tap/ds-callrecorder` |
+| [DS Telegram CallRecorder](https://github.com/dstudiolabs/ds-callrecorder) | Unofficial Telegram call recorder with on-device transcription | `brew install --cask ds-callrecorder` |
 | [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) | Internet speed and data usage in the menu bar | _coming soon_ |
 | [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) | Claude and ChatGPT (Codex) subscription limits in the menu bar | _coming soon_ |
 
@@ -23,5 +24,5 @@ All apps are signed with a Developer ID, notarized by Apple and licensed under M
 
 ## Українською
 
-Безкоштовні програми DStudio для Mac з відкритим кодом. Встановлення: `brew install --cask dstudiolabs/tap/<програма>`.
+Безкоштовні програми DStudio для Mac з відкритим кодом. Встановлення: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask <програма>`.
 Усі програми — на <https://dstudio.com.ua/soft>.
