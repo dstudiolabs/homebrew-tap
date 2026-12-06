@@ -1,6 +1,6 @@
 cask "ds-bytecontrol" do
-  version "1.0"
-  sha256 "0797acf0d6d2133783eb97b5a1ad309b5c4c4ddbbb13fd7a3a4a77c04c990993"
+  version "1.0.1"
+  sha256 "ce6a7f5559071c7c7463237985ee8e51465c5308e0570f1e29db50ea2f3d7d51"
 
   url "https://github.com/dstudiolabs/ds-bytecontrol/releases/download/v#{version}/DS-ByteControl.dmg",
       verified: "github.com/dstudiolabs/ds-bytecontrol/"
@@ -9,7 +9,7 @@ cask "ds-bytecontrol" do
   homepage "https://dstudio.com.ua/soft/ds-bytecontrol/"
 
   livecheck do
-    url "https://dstudio.com.ua/soft/ds-bytecontrol/latest.json"
+    url "https://github.com/dstudiolabs/ds-bytecontrol/releases/latest/download/latest.json"
     strategy :json do |json|
       json["version"]
     end

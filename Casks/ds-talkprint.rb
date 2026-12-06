@@ -1,6 +1,6 @@
 cask "ds-talkprint" do
-  version "1.0"
-  sha256 "f564709f630e0d38d135c98b081d8d1d741cef7e921c3f8909be74beae9bd282"
+  version "1.0.1"
+  sha256 "fc9003d00fc304ccb97f9b6c9db5cdf68775f5f93e62ad739535aebf4ccb90b9"
 
   url "https://github.com/dstudiolabs/ds-talkprint/releases/download/v#{version}/DS-TalkPrint.dmg",
       verified: "github.com/dstudiolabs/ds-talkprint/"
@@ -9,7 +9,7 @@ cask "ds-talkprint" do
   homepage "https://dstudio.com.ua/soft/ds-talkprint"
 
   livecheck do
-    url "https://dstudio.com.ua/soft/ds-talkprint/latest.json"
+    url "https://github.com/dstudiolabs/ds-talkprint/releases/latest/download/latest.json"
     strategy :json do |json|
       json["version"]
     end

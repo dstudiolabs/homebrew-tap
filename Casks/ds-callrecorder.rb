@@ -1,15 +1,15 @@
 cask "ds-callrecorder" do
-  version "1.0"
-  sha256 "bc99c27e7969800fa64b441bbe59057dac25f0c6db56ad9a84e0a20d9cd6ee01"
+  version "1.0.1"
+  sha256 "e0cb20693ecaf8e9445bafe55137adb99f8209c8eed30eb79a4ca681b882a459"
 
   url "https://github.com/dstudiolabs/ds-callrecorder/releases/download/v#{version}/DS-CallRecorder.dmg",
       verified: "github.com/dstudiolabs/ds-callrecorder/"
   name "DS Telegram CallRecorder"
   desc "Unofficial Telegram call recorder with on-device transcription"
-  homepage "https://dstudio.com.ua/soft/calls"
+  homepage "https://dstudio.com.ua/soft/ds-callrecorder/"
 
   livecheck do
-    url "https://dstudio.com.ua/soft/calls/latest.json"
+    url "https://github.com/dstudiolabs/ds-callrecorder/releases/latest/download/latest.json"
     strategy :json do |json|
       json["version"]
     end

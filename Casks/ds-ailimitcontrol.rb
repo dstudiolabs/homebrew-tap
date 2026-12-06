@@ -1,6 +1,6 @@
 cask "ds-ailimitcontrol" do
-  version "1.0"
-  sha256 "ce51994a638582b7385def84fb96022053c7244a54e6f15baacb2ec2a9d4c0c1"
+  version "1.0.1"
+  sha256 "d2bdbd7a086bb7a0c6b16898d3b6718944435b2bdfba636796e5e2b8d416666f"
 
   url "https://github.com/dstudiolabs/ds-ailimitcontrol/releases/download/v#{version}/DS-AiLimitControl.dmg",
       verified: "github.com/dstudiolabs/ds-ailimitcontrol/"
@@ -9,7 +9,7 @@ cask "ds-ailimitcontrol" do
   homepage "https://dstudio.com.ua/soft/ds-ailimitcontrol/"
 
   livecheck do
-    url "https://dstudio.com.ua/soft/ds-ailimitcontrol/latest.json"
+    url "https://github.com/dstudiolabs/ds-ailimitcontrol/releases/latest/download/latest.json"
     strategy :json do |json|
       json["version"]
     end

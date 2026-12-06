@@ -1,6 +1,6 @@
 cask "ds-notsleep" do
-  version "1.0"
-  sha256 "b8bb418fabcabb205cf88d8d4b7c3e7bf079f6d9f457c381825f945b9b7b0301"
+  version "1.0.1"
+  sha256 "c7dca2d3012b8478dd139000aa58bfe9055deb9d1b21b5684fdcda3403de10bc"
 
   url "https://github.com/dstudiolabs/ds-notsleep/releases/download/v#{version}/DS-NotSleep.dmg",
       verified: "github.com/dstudiolabs/ds-notsleep/"
@@ -9,7 +9,7 @@ cask "ds-notsleep" do
   homepage "https://dstudio.com.ua/soft/ds-notsleep"
 
   livecheck do
-    url "https://dstudio.com.ua/soft/ds-notsleep/latest.json"
+    url "https://github.com/dstudiolabs/ds-notsleep/releases/latest/download/latest.json"
     strategy :json do |json|
       json["version"]
     end
