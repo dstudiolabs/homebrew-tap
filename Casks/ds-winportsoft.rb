@@ -1,6 +1,6 @@
 cask "ds-winportsoft" do
-  version "1.0"
-  sha256 "2471fe01ef52c385a2755633a174b7f41b47bdb2bddceed7aa7f882e6b8a013d"
+  version "1.0.1"
+  sha256 "877ea7def91d22dabe1e6b5bde6de160863c3e6ff8b460843da5298fba0f8942"
 
   url "https://github.com/dstudiolabs/ds-winportsoft/releases/download/v#{version}/DS-WinPortSoft.dmg",
       verified: "github.com/dstudiolabs/ds-winportsoft/"
