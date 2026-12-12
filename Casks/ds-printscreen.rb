@@ -1,6 +1,6 @@
 cask "ds-printscreen" do
-  version "1.0.1"
-  sha256 "3d8f21f555ddfb82e291550491379407b30bede29f648488943f9a76a0f8e2ac"
+  version "1.1.0"
+  sha256 "88262306b579bf7e9c0045b820094099084896dd25814b9b64c5959233d3bd51"
 
   url "https://github.com/dstudiolabs/ds-printscreen/releases/download/v#{version}/DS-PrintScreen.dmg",
       verified: "github.com/dstudiolabs/ds-printscreen/"
